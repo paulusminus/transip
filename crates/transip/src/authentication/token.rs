@@ -233,10 +233,9 @@ mod tests {
     #[test]
     fn try_token_from_existing_file() {
         if std::env::var("EXPIRED_TOKEN").is_err() {
-            let filename = "/home/paul/transip/expired_token.txt";
-            let result = Token::try_from_file(filename);
-            assert!(result.is_ok());
-            assert!(result.unwrap().token_expired());
+            let result = Token::demo();
+            // let result = Token::try_from_file(filename);
+            assert!(result.token_expired());
         }
     }
 

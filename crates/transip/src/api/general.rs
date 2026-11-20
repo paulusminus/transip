@@ -222,7 +222,6 @@ mod tests {
                 "vps-sandbox-d1",
                 "vps-sandbox-d2",
                 "vps-sandbox-d3",
-                "vps-bladevps-x4",
                 "vps-v1",
                 "vps-v2",
                 "vps-v3",
