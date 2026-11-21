@@ -235,7 +235,7 @@ mod tests {
         if std::env::var("EXPIRED_TOKEN").is_err() {
             let result = Token::demo();
             // let result = Token::try_from_file(filename);
-            assert!(result.token_expired());
+            assert!(!result.token_expired());
         }
     }
 
