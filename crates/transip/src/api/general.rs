@@ -227,6 +227,8 @@ mod tests {
                 "vps-v3",
                 "vps-v4",
                 "vps-v5",
+                "vps-v6",
+                "vps-v7",
             ]
         );
     }
